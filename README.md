@@ -12,30 +12,35 @@ Somebody has to look into it. Somebody with whiskers.
 
 ## What's in it
 
-- **A big island to roam.** Nine regions, from the cosy village of Hearthwick to snowy Frostwhisker Heights, the forges of Cinderpaw Hollow and the beaches of Saltpaw Harbour, with 48 hidden places to find along the way.
-- **A full story.** 75 quests: 32 in the main story and 43 on the side. The people you meet are spoken aloud, and all of them have opinions.
-- **Your own cat.** Twelve breeds, plus accessories to buy in the shops. Pick one of six powers, such as Moonleap or Shadowstep, and one of four traits.
-- **Building.** More than 50 pieces for cabins, furniture, lights and gardens. What you build is kept in your save, and your friends can use it too.
-- **Fighting, gently.** Swipe at mischievous shades, brew potions, and think twice before you hit a crab.
-- **Being a cat.** Sit in boxes, nap in strangers' beds, play-fight, cuddle, sail a boat and bounce on trampolines.
+- **A big world to roam.** Eleven regions, two of them islands you sail to and five more little ones further out, from the cosy village of Hearthwick to snowy Frostwhisker Heights, the forges of Cinderpaw Hollow and the beaches of Saltpaw Harbour, with more than 70 hidden places to find along the way. Most of the houses are open: go in, play the piano, watch the fish, take a bath.
+- **Towns that grow.** Watch for pegs and string, then scaffolding with cats hammering away, then a finished house with a new neighbour in it. Market day moves from town to town, and the notice boards have the news.
+- **A full story.** 85 quests: 32 in the main story and 53 on the side. The people you meet are spoken aloud, and all of them have opinions.
+- **Your own cat.** Twelve breeds, plus more than 210 accessories to buy in the shops. Pick one of six powers, such as Moonleap or Shadowstep, and one of four traits.
+- **Building.** 99 pieces: walls and roofs, whole ready-made houses, furniture, lights, gardens, pianos, even a carousel. There are 15 plots around the map waiting for one. What you build is kept in your save, and your friends can use it too.
+- **Fighting, gently.** Every region has its own troublemakers, from clockwork mice to treasure chests that bite, and its own bosses. Swipe, dodge, brew potions, and take the hint when a crab puts its claws up.
+- **Being a cat.** Sit in boxes, nap in strangers' beds, play-fight, cuddle, sail a boat, ride a carousel and race the clock on two parkour courses.
 - **Pick your view.** A follow camera, a storybook camera, or first person through your cat's own eyes.
 
 ### Screenshots
 
 | | |
 |---|---|
-| ![Two cats galloping along a beach past some crabs](images/running.jpg) | ![The fountain in the village square](images/village.jpg) |
-| Race along the beach | Meet the neighbours in Hearthwick |
-| ![A finished wooden cabin with a mailbox and a washing line](images/cabin.jpg) | ![A cat in a small sailing boat with a paw print on the sail](images/boat.jpg) |
-| Build a home | Set sail |
-| ![A cat talking to Mayor Bramblewick, who is a large pig](images/mayor.jpg) | ![Two cats fighting purple shades in the village square](images/shades.jpg) |
-| Get hired by the Mayor | Chase off the shades |
-| ![First-person view of a furry paw swiping at a crab](images/first-person.jpg) | ![A cat in a dark cave with glowing mushrooms and purple crystals](images/cave.jpg) |
-| See it through your cat's eyes | Find what's hidden underground |
-| ![A waterfall pouring into a green pool in the snow](images/waterfall.jpg) | ![The snowy village at Frostwhisker Heights with a giant snow cat](images/snow.jpg) |
-| Stop and look at things | Wrap up warm in Frostwhisker Heights |
+| ![The stone fountain in the village square at Hearthwick](images/village.jpg) | ![Giant mushrooms and market stalls in Mosswhistle Wood](images/mosswood.jpg) |
+| The village that naps together | Mosswhistle Wood |
+| ![A timber house frame with scaffolding round it](images/building-site.jpg) | ![The same house finished, with its door open](images/new-house.jpg) |
+| First the scaffolding goes up... | ...then somebody moves in |
+| ![Timber platforms on braced log legs](images/parkour.jpg) | ![A second timber course among palm trees by the sea](images/parkour-cay.jpg) |
+| The Scramble, outside Hearthwick | Kiki's Course, on Coconut Cay |
+| ![A small island with palm trees, cat beds and a round temple](images/isle-of-naps.jpg) | ![A small wooden sailing boat on open water](images/boat.jpg) |
+| The Isle of Naps | Set sail |
+| ![A crab with its claws raised in front of a cat](images/crab.jpg) | ![A beach house, a mushroom house and a lantern house](images/houses.jpg) |
+| Claws up means back off | Whole houses to build |
 
-### The nine regions
+Some of the outfits:
+
+![Twelve cats wearing hats, glasses, boots, instruments and one octopus](images/accessories.jpg)
+
+### The eleven regions
 
 | Region | |
 |---|---|
@@ -48,22 +53,24 @@ Somebody has to look into it. Somebody with whiskers.
 | Cinderpaw Hollow | The forge at the bottom of the world |
 | The Moonspire | The last stair before the sky |
 | Saltpaw Harbour | Where the tide brings things home |
+| Coconut Cay | Where Monday never landed |
+| Lantern Isle | The island that stays up late |
 
 ## Install
 
 You need a Windows PC with a graphics card that supports DirectX 12. You don't need Unreal Engine or anything else.
 
-1. Get the `WhiskerWRLD-...-Windows.zip` file from the newest entry on the [Releases page](https://github.com/Jbam9/whiskerwrld/releases). It is about 800 MB.
-2. Right-click the zip and choose **Extract All**. Don't play from inside the zip.
-3. Open the new folder and double-click `Whiskerwrld.exe`.
-
-The first time you play:
+1. Get `WhiskerWRLD-...-Setup.exe` from the newest entry on the [Releases page](https://github.com/Jbam9/whiskerwrld/releases). It is about 940 MB.
+2. Double-click it and click through. It needs no administrator password.
+3. Start the game from the WhiskerWRLD icon on your desktop or in the Start menu.
 
 - If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. The game is homemade, so Windows doesn't recognise it yet.
-- If it asks to install Microsoft files, say yes.
 - If it asks about network access, allow it on private networks. Co-op needs it.
+- To remove it, go to Windows **Settings**, **Apps**, find WhiskerWRLD and choose **Uninstall**. Your saves are kept.
 
-**Running slowly?** Go to Settings, Overall quality, and choose Medium or Low.
+Prefer not to install anything? Get the `-Windows.zip` file instead, right-click it, choose **Extract All**, and run `Whiskerwrld.exe` from the new folder. Don't play from inside the zip.
+
+**Running slowly?** Smart sharpness is on by default and keeps things smooth. If that isn't enough, go to Settings, Overall quality, and choose Medium or Low.
 
 ## Play together
 
@@ -73,7 +80,7 @@ Co-op is for two to four players on the same home network. There is no online ma
 2. One player picks **Multiplayer**, then **Host a game**.
 3. Everyone else picks **Multiplayer**, then **Find games**. If the game doesn't show up, type in the address shown on the host's screen.
 
-The host keeps the save, and friends can come and go. Your friend shows up as a blue paw on your screen with their name and distance. To jump straight to them, pause and pick **Go to**.
+The host keeps the save, and friends can come and go. Friends are arrows on your map, and you can see the waypoints they set. To jump straight to them, pause and pick **Go to**.
 
 ## Controls
 
@@ -81,7 +88,7 @@ The host keeps the save, and friends can come and go. Your friend shows up as a 
 |---|---|---|
 | Move | W A S D | Left stick |
 | Look | Mouse | Right stick |
-| Jump | Space | A |
+| Jump, and again in mid-air | Space | A |
 | Run | Shift | LT |
 | Swipe | Left click | RT |
 | Use your power | Q or right click | Y |
@@ -111,3 +118,4 @@ WhiskerWRLD is made with Unreal Engine 5. The cats, story, towns, map, music and
 - **Textures, rocks, statues, crates and lanterns:** [Poly Haven](https://polyhaven.com), CC0
 - **Fonts:** Gabriela and Nunito, SIL Open Font License
 - **Voices:** [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache License 2.0. Every voice was invented from a written description. No real person was recorded or copied.
+- **Setup wizard:** made with [Inno Setup](https://jrsoftware.org/isinfo.php)
