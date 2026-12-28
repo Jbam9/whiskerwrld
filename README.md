@@ -1,5 +1,7 @@
 # WhiskerWRLD
 
+![Two cats cuddling at the end of a pier at Saltpaw Harbour, under the WhiskerWRLD logo](images/title.jpg)
+
 **A storybook co-op adventure for one to four cats.**
 
 Every morning, the Hearthmoon purrs the whole world awake. This morning, not a murmur. The moon's song has broken and fallen to earth as seven Purrstones, something is stealing every sound it can find, and the Mayor is panicking in an organised fashion.
@@ -17,6 +19,21 @@ Somebody has to look into it. Somebody with whiskers.
 - **Fighting, gently.** Swipe at mischievous shades, brew potions, and think twice before you hit a crab.
 - **Being a cat.** Sit in boxes, nap in strangers' beds, play-fight, cuddle, sail a boat and bounce on trampolines.
 - **Pick your view.** A follow camera, a storybook camera, or first person through your cat's own eyes.
+
+### Screenshots
+
+| | |
+|---|---|
+| ![Two cats galloping along a beach past some crabs](images/running.jpg) | ![The fountain in the village square](images/village.jpg) |
+| Race along the beach | Meet the neighbours in Hearthwick |
+| ![A finished wooden cabin with a mailbox and a washing line](images/cabin.jpg) | ![A cat in a small sailing boat with a paw print on the sail](images/boat.jpg) |
+| Build a home | Set sail |
+| ![A cat talking to Mayor Bramblewick, who is a large pig](images/mayor.jpg) | ![Two cats fighting purple shades in the village square](images/shades.jpg) |
+| Get hired by the Mayor | Chase off the shades |
+| ![First-person view of a furry paw swiping at a crab](images/first-person.jpg) | ![A cat in a dark cave with glowing mushrooms and purple crystals](images/cave.jpg) |
+| See it through your cat's eyes | Find what's hidden underground |
+| ![A waterfall pouring into a green pool in the snow](images/waterfall.jpg) | ![The snowy village at Frostwhisker Heights with a giant snow cat](images/snow.jpg) |
+| Stop and look at things | Wrap up warm in Frostwhisker Heights |
 
 ### The nine regions
 
