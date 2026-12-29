@@ -16,8 +16,10 @@ Somebody has to look into it. Somebody with whiskers.
 - **Towns that grow.** Watch for pegs and string, then scaffolding with cats hammering away, then a finished house with a new neighbour in it. Market day moves from town to town, and the notice boards have the news.
 - **A full story.** 85 quests: 32 in the main story and 53 on the side. The people you meet are spoken aloud, and all of them have opinions.
 - **Your own cat.** Twelve breeds, plus more than 210 accessories to buy in the shops. Pick one of six powers, such as Moonleap or Shadowstep, and one of four traits.
-- **Building.** 99 pieces: walls and roofs, whole ready-made houses, furniture, lights, gardens, pianos, even a carousel. There are 15 plots around the map waiting for one. What you build is kept in your save, and your friends can use it too.
-- **Fighting, gently.** Every region has its own troublemakers, from clockwork mice to treasure chests that bite, and its own bosses. Swipe, dodge, brew potions, and take the hint when a crab puts its claws up.
+- **Building.** More than 100 pieces: walls and roofs, whole ready-made houses, furniture, lights, gardens, pianos, even a carousel. Hold the button and walk to lay your own paths. There are 15 plots around the map waiting for one. What you build is kept in your save, and your friends can use it too.
+- **Days and nights.** A day lasts about 25 minutes. At dusk the windows and street lights come on, and the way home is lit.
+- **Fighting.** Every region has its own troublemakers, from clockwork mice to treasure chests that bite, and its own bosses. Swipe, dodge, brew potions, revive a friend who runs out of hearts, and stay out of the fire.
+- **Treasure.** Wooden, silver and royal chests all over the map, one share for each player, and clothes with powers of their own.
 - **Being a cat.** Sit in boxes, nap in strangers' beds, play-fight, cuddle, sail a boat, ride a carousel and race the clock on two parkour courses.
 - **Pick your view.** A follow camera, a storybook camera, or first person through your cat's own eyes.
 
@@ -25,8 +27,8 @@ Somebody has to look into it. Somebody with whiskers.
 
 | | |
 |---|---|
-| ![The stone fountain in the village square at Hearthwick](images/village.jpg) | ![Giant mushrooms and market stalls in Mosswhistle Wood](images/mosswood.jpg) |
-| The village that naps together | Mosswhistle Wood |
+| ![A road at night, lit by a row of warm street lights](images/night.jpg) | ![Giant mushrooms and market stalls in Mosswhistle Wood](images/mosswood.jpg) |
+| The street lights come on at dusk | Mosswhistle Wood |
 | ![A timber house frame with scaffolding round it](images/building-site.jpg) | ![The same house finished, with its door open](images/new-house.jpg) |
 | First the scaffolding goes up... | ...then somebody moves in |
 | ![Timber platforms on braced log legs](images/parkour.jpg) | ![A second timber course among palm trees by the sea](images/parkour-cay.jpg) |
@@ -35,6 +37,12 @@ Somebody has to look into it. Somebody with whiskers.
 | The Isle of Naps | Set sail |
 | ![A crab with its claws raised in front of a cat](images/crab.jpg) | ![A beach house, a mushroom house and a lantern house](images/houses.jpg) |
 | Claws up means back off | Whole houses to build |
+| ![A home-made cobbled path across a meadow at night, lit by two street lights](images/path.jpg) | ![The village square at sunrise](images/sunrise.jpg) |
+| Walk, and the path follows | Sunrise in Hearthwick |
+
+Some of the neighbours:
+
+![A horse, a white rabbit, a swan, a penguin, a mountain goat, a fox, an eagle owl and a nine-tailed fox](images/animals.jpg)
 
 Some of the outfits:
 
@@ -60,7 +68,7 @@ Some of the outfits:
 
 You need a Windows PC with a graphics card that supports DirectX 12. You don't need Unreal Engine or anything else.
 
-1. Get `WhiskerWRLD-...-Setup.exe` from the newest entry on the [Releases page](https://github.com/Jbam9/whiskerwrld/releases). It is about 940 MB.
+1. Get `WhiskerWRLD-...-Setup.exe` from the newest entry on the [Releases page](https://github.com/Jbam9/whiskerwrld/releases). It is about 1 GB.
 2. Double-click it and click through. It needs no administrator password.
 3. Start the game from the WhiskerWRLD icon on your desktop or in the Start menu.
 
@@ -100,6 +108,8 @@ The host keeps the save, and friends can come and go. Friends are arrows on your
 | Journal | J | Right stick click |
 | Bag and potions | I | D-pad right |
 | Use a potion / choose the next | G / R | RB / LB |
+| Use something from the shelf | 1 to 6 | RB |
+| Help a fallen friend | Hold E | Hold X |
 | Change camera | T | Left stick click |
 
 ## Updates
@@ -114,7 +124,8 @@ This is a beta, so some things will be. [Open an issue](https://github.com/Jbam9
 
 WhiskerWRLD is made with Unreal Engine 5. The cats, story, towns, map, music and sound effects are original to this project.
 
-- **Animals, creatures, some buildings, trees and props:** [vinish.dev](https://vinish.dev/free-3d-models/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified (merged, simplified, recoloured, bases removed)
+- **Animals:** [Mint](https://mint.gg/free-3d-models), CC0, rigged and animated for this game
+- **Creatures, some buildings, trees and props:** [vinish.dev](https://vinish.dev/free-3d-models/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified (merged, simplified, recoloured, bases removed)
 - **Textures, rocks, statues, crates and lanterns:** [Poly Haven](https://polyhaven.com), CC0
 - **Fonts:** Gabriela and Nunito, SIL Open Font License
 - **Voices:** [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), Apache License 2.0. Every voice was invented from a written description. No real person was recorded or copied.
