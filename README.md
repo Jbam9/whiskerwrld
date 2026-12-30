@@ -17,6 +17,7 @@ Somebody has to look into it. Somebody with whiskers.
 - **A full story.** 85 quests: 32 in the main story and 53 on the side. The people you meet are spoken aloud, and all of them have opinions.
 - **Your own cat.** Twelve breeds, plus more than 210 accessories to buy in the shops. Pick one of six powers, such as Moonleap or Shadowstep, and one of four traits.
 - **Building.** More than 100 pieces: walls and roofs, whole ready-made houses, furniture, lights, gardens, pianos, even a carousel. Hold the button and walk to lay your own paths. There are 15 plots around the map waiting for one. What you build is kept in your save, and your friends can use it too.
+- **Open doors.** Every house has a room to walk into, from igloos and mushroom houses to castle towers and an observatory.
 - **Days and nights.** A day lasts about 25 minutes. At dusk the windows and street lights come on, and the way home is lit.
 - **Fighting.** Every region has its own troublemakers, from clockwork mice to treasure chests that bite, and its own bosses. Swipe, dodge, brew potions, revive a friend who runs out of hearts, and stay out of the fire.
 - **Treasure.** Wooden, silver and royal chests all over the map, one share for each player, and clothes with powers of their own.
@@ -39,6 +40,8 @@ Somebody has to look into it. Somebody with whiskers.
 | Claws up means back off | Whole houses to build |
 | ![A home-made cobbled path across a meadow at night, lit by two street lights](images/path.jpg) | ![The village square at sunrise](images/sunrise.jpg) |
 | Walk, and the path follows | Sunrise in Hearthwick |
+| ![A cat on a round rug in front of a stone fireplace](images/cottage.jpg) | ![A cat rolling about in a ball pit full of coloured balls](images/ball-pit.jpg) |
+| Every house is open | Best. Room. Ever. |
 
 Some of the neighbours:
 
