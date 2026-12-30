@@ -14,10 +14,12 @@ Somebody has to look into it. Somebody with whiskers.
 
 - **A big world to roam.** Eleven regions, two of them islands you sail to and five more little ones further out, from the cosy village of Hearthwick to snowy Frostwhisker Heights, the forges of Cinderpaw Hollow and the beaches of Saltpaw Harbour, with more than 70 hidden places to find along the way. Most of the houses are open: go in, play the piano, watch the fish, take a bath.
 - **Towns that grow.** Watch for pegs and string, then scaffolding with cats hammering away, then a finished house with a new neighbour in it. Market day moves from town to town, and the notice boards have the news.
-- **A full story.** 85 quests: 32 in the main story and 53 on the side. The people you meet are spoken aloud, and all of them have opinions.
+- **A full story.** 86 quests: 32 in the main story and 54 on the side. The people you meet are spoken aloud, and all of them have opinions.
 - **Your own cat.** Twelve breeds, plus more than 210 accessories to buy in the shops. Pick one of six powers, such as Moonleap or Shadowstep, and one of four traits.
 - **Building.** More than 100 pieces: walls and roofs, whole ready-made houses, furniture, lights, gardens, pianos, even a carousel. Hold the button and walk to lay your own paths. There are 15 plots around the map waiting for one. What you build is kept in your save, and your friends can use it too.
 - **Open doors.** Every house has a room to walk into, from igloos and mushroom houses to castle towers and an observatory.
+- **Painting.** Your cat paints real pictures at the easel, stroke by stroke, and they stay there.
+- **The Ballfather.** Three hundred balls, one very large cat. Mind your manners.
 - **Days and nights.** A day lasts about 25 minutes. At dusk the windows and street lights come on, and the way home is lit.
 - **Fighting.** Every region has its own troublemakers, from clockwork mice to treasure chests that bite, and its own bosses. Swipe, dodge, brew potions, revive a friend who runs out of hearts, and stay out of the fire.
 - **Treasure.** Wooden, silver and royal chests all over the map, one share for each player, and clothes with powers of their own.
@@ -42,6 +44,8 @@ Somebody has to look into it. Somebody with whiskers.
 | Walk, and the path follows | Sunrise in Hearthwick |
 | ![A cat on a round rug in front of a stone fireplace](images/cottage.jpg) | ![A cat rolling about in a ball pit full of coloured balls](images/ball-pit.jpg) |
 | Every house is open | Best. Room. Ever. |
+| ![A cat on a footstool painting a portrait of a cat in a top hat](images/painting.jpg) | ![Two cats at the end of a pier under the WhiskerWRLD logo](images/title.jpg) |
+| A portrait of somebody important | Come on in |
 
 Some of the neighbours:
 
